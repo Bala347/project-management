@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Segoe UI Variable Text", "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  --color-sidebar: #2e2e30;
+  --color-sidebar-hover: #3d3d40;
+  --color-sidebar-active: #4a4a4e;
+  --color-sidebar-text: #f5f4f3;
+  --color-sidebar-muted: #a2a0a2;
+  --color-ink: #1e1f21;
+  --color-ink-muted: #6d6e6f;
+  --color-ink-faint: #a2a0a2;
+  --color-line: #e8e8e9;
+  --color-line-strong: #cfcbcb;
+  --color-hover: #f5f5f5;
+  --color-selected: #edf1fc;
+  --color-primary: #4573d2;
+  --color-primary-hover: #3f69c0;
+  --color-done: #58a182;
+  --color-danger: #c92f54;
+}
+
+html,
+body {
+  height: 100%;
+  background: #ffffff;
+  color: var(--color-ink);
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+}
+
+/* thin scrollbars like the design */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #c4c4c4 transparent;
+}
